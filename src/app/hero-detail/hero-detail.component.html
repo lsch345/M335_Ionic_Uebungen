@@ -1,0 +1,18 @@
+<ion-header>
+  <ion-toolbar color="danger">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/tabs/tab1"></ion-back-button>
+    </ion-buttons>
+    <ion-title>{{ hero?.name }}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding" *ngIf="hero">
+  <ion-item>
+    <ion-label>
+      <h2>ID: {{ hero.id }}</h2>
+      <h2>Name: {{ hero.name }}</h2>
+      <p>Kraft: {{ hero.power || '–' }}</p>
+    </ion-label>
+  </ion-item>
+</ion-content>

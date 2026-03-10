@@ -1,0 +1,19 @@
+<ion-header>
+  <ion-toolbar color="danger">
+    <ion-title>Heroes</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+  <ion-list>
+
+    <ion-item *ngFor="let hero of heroes" (click)="onSelect(hero)">
+      <ion-label>
+        {{hero.name}}
+      </ion-label>
+    </ion-item>
+
+  </ion-list>
+
+</ion-content>
